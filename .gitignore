@@ -1,0 +1,18 @@
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+scripts/aws_resources.env
+scripts/duckdns.env
+**/server.env
+
+# Local backups and database dumps
+backups/
+
+# Private keys and credentials
+*.pem
+*.key
+*credentials*
+*secrets*
